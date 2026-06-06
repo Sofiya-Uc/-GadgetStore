@@ -1,0 +1,15 @@
+C:\Users\Sofiya\source\repos\GadgetStore\obj\Debug\net10.0\GadgetStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sofiya\source\repos\GadgetStore\obj\Debug\net10.0\GadgetStore.AssemblyInfoInputs.cache
+C:\Users\Sofiya\source\repos\GadgetStore\obj\Debug\net10.0\GadgetStore.AssemblyInfo.cs
+C:\Users\Sofiya\source\repos\GadgetStore\obj\Debug\net10.0\GadgetStore.csproj.CoreCompileInputs.cache
+C:\Users\Sofiya\source\repos\GadgetStore\bin\Debug\net10.0\GadgetStore.exe
+C:\Users\Sofiya\source\repos\GadgetStore\bin\Debug\net10.0\GadgetStore.deps.json
+C:\Users\Sofiya\source\repos\GadgetStore\bin\Debug\net10.0\GadgetStore.runtimeconfig.json
+C:\Users\Sofiya\source\repos\GadgetStore\bin\Debug\net10.0\GadgetStore.dll
+C:\Users\Sofiya\source\repos\GadgetStore\bin\Debug\net10.0\GadgetStore.pdb
+C:\Users\Sofiya\source\repos\GadgetStore\obj\Debug\net10.0\GadgetStore.dll
+C:\Users\Sofiya\source\repos\GadgetStore\obj\Debug\net10.0\refint\GadgetStore.dll
+C:\Users\Sofiya\source\repos\GadgetStore\obj\Debug\net10.0\GadgetStore.pdb
+C:\Users\Sofiya\source\repos\GadgetStore\obj\Debug\net10.0\GadgetStore.genruntimeconfig.cache
+C:\Users\Sofiya\source\repos\GadgetStore\obj\Debug\net10.0\ref\GadgetStore.dll
+C:\Users\Sofiya\source\repos\GadgetStore\obj\Debug\net10.0\GadgetStore.sourcelink.json
